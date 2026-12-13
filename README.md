@@ -15,7 +15,7 @@ Financial institutions and lenders lose significant capital to non-performing lo
 ![Exploratory Data Analysis](eda_credit_risk.png)
 
 * **Class Imbalance:** Approximately **78.2%** of loans were repaid while **21.8%** defaulted, requiring stratified sampling and ROC-AUC / Precision-Recall evaluation rather than raw accuracy alone.
-* **Credit Grade Risk Cliff:** Default rates rise steadily from Grades A–C (~10%–21%) before jumping sharply to nearly **60% in Grade D** and **over 95% in Grade G**.
+* **Credit Grade Risk Cliff:** Default rates rise steadily from Grades A–C (~10%-21%) before jumping sharply to nearly **60% in Grade D** and **over 95% in Grade G**.
 * **Debt-to-Income Pressure:** Defaulted borrowers exhibit a substantially higher median loan-to-income ratio (~24%) than non-defaulters (~13%).
 
 ## Model Performance Comparison
@@ -29,7 +29,7 @@ Both models were evaluated on a stratified 20% hold-out test set (`6,482` loans)
 ![Model Results and Feature Importance](model_results_credit_risk.png)
 
 ## Key Drivers & Business Recommendations
-1. **Enforce Debt-to-Income & Interest-Burden Caps:** `loan_percent_income` and the engineered `interest_to_income_ratio` rank among the top predictors of default[cite: 14]. Applicants whose total loan exceeds **25%–30% of annual income** should require secondary affordability verification or reduced principal limits.
+1. **Enforce Debt-to-Income & Interest-Burden Caps:** `loan_percent_income` and the engineered `interest_to_income_ratio` rank among the top predictors of default[cite: 14]. Applicants whose total loan exceeds **25%-30% of annual income** should require secondary affordability verification or reduced principal limits.
 2. **Tighten Underwriting for High-Risk Grades & Renter Profiles:** Borrowers in **Loan Grades D-G** and renters (`person_home_ownership_RENT`) show markedly higher default concentrations and should face tiered risk-based pricing or collateral requirements[cite: 13, 14].
 3. **Deploy Two-Stage Risk Screening:** Use **Gradient Boosting** (`0.9442` ROC-AUC, `96%` precision) for automated high-confidence risk flagging, while routing borderline applications flagged by the high-recall **Logistic Regression** model (`78%` recall) to manual credit review.
 
