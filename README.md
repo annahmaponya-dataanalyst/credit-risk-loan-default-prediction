@@ -15,7 +15,7 @@ Financial institutions and lenders lose significant capital to non-performing lo
 ![Exploratory Data Analysis](eda_credit_risk.png)
 
 * **Class Imbalance:** Approximately **78.2%** of loans were repaid while **21.8%** defaulted, requiring stratified sampling and ROC-AUC / Precision-Recall evaluation rather than raw accuracy alone.
-* **Credit Grade Risk Cliff:** Default rates rise steadily from Grades A–C (~10%-21%) before jumping sharply to nearly **60% in Grade D** and **over 95% in Grade G**.
+* **Credit Grade Risk Cliff:** Default rates rise steadily from Grades A-C (~10%-21%) before jumping sharply to nearly **60% in Grade D** and **over 95% in Grade G**.
 * **Debt-to-Income Pressure:** Defaulted borrowers exhibit a substantially higher median loan-to-income ratio (~24%) than non-defaulters (~13%).
 
 ## Model Performance Comparison
