@@ -30,7 +30,7 @@ Both models were evaluated on a stratified 20% hold-out test set (`6,482` loans)
 
 ## Key Drivers & Business Recommendations
 1. **Enforce Debt-to-Income & Interest-Burden Caps:** `loan_percent_income` and the engineered `interest_to_income_ratio` rank among the top predictors of default[cite: 14]. Applicants whose total loan exceeds **25%–30% of annual income** should require secondary affordability verification or reduced principal limits.
-2. **Tighten Underwriting for High-Risk Grades & Renter Profiles:** Borrowers in **Loan Grades D–G** and renters (`person_home_ownership_RENT`) show markedly higher default concentrations and should face tiered risk-based pricing or collateral requirements[cite: 13, 14].
+2. **Tighten Underwriting for High-Risk Grades & Renter Profiles:** Borrowers in **Loan Grades D-G** and renters (`person_home_ownership_RENT`) show markedly higher default concentrations and should face tiered risk-based pricing or collateral requirements[cite: 13, 14].
 3. **Deploy Two-Stage Risk Screening:** Use **Gradient Boosting** (`0.9442` ROC-AUC, `96%` precision) for automated high-confidence risk flagging, while routing borderline applications flagged by the high-recall **Logistic Regression** model (`78%` recall) to manual credit review.
 
 ## Tools Used
